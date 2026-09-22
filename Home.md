@@ -2,10 +2,10 @@
 
 
 ## Team 
-Anna 
-Andreas
-Luka
-Pierre 
+* Anna 
+* Andreas
+* Luka
+* Pierre 
 
 ## Introduction 
 
